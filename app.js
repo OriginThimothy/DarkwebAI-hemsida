@@ -11,6 +11,7 @@ en: {
   size16: 'Darkweb AI, or one to three small models (2–5 GB each).',
   size32: 'Darkweb AI with room to spare, or several models up to medium size (about 9 GB).',
   size256: 'A whole library, including large models of 40 GB or more. They need a powerful computer.',
+  picAlt: 'Darkweb AI logo',
   remove: 'Remove', suggest: 'please suggest models', models: 'models',
   subject: 'Order from darkwebai.net', hello: 'Hello! I would like to order:', country: 'Ship to', message: 'Message',
   bye: 'Please reply with the total price, shipping and payment details.',
@@ -22,8 +23,14 @@ sv: {
   heroTitle: 'En privat AI för dark web, på ett USB-minne',
   heroText: 'Sätt i det, skriv ditt lösenord och fråga. Darkweb AI har en egen AI-modell, Tor och en sökagent som letar igenom onionsidor åt dig.',
   heroOrder: 'Beställ ett minne', heroMore: 'Se hur det fungerar',
-  picAlt: 'En halverad lök med en USB-kontakt som stjälk. Lagren utifrån och in: ditt lösenord, det krypterade valvet, Tor och den lokala AI:n.',
-  ring1: 'Ditt lösenord', ring2: 'Krypterat valv', ring3: 'Tor', ring4: 'Lokal AI',
+  picAlt: 'Darkweb AI:s logotyp', capH: 'Allt finns på minnet', capP: 'AI-modell, Tor och sökagent i ett valv',
+  fact1: 'kryptering av valvet', fact2: 'sökmotorer', fact3: 'gigabyte, USB eller SD',
+  ePro: 'Projektet', eSt: 'Minnena', eSh: 'Butik', eCo: 'Kontakt',
+  f5h: 'Lägg till en tillfällig sökmotor', f5p: 'Hittat en ny sökmotor? Lägg in adressen och använd den direkt. Den finns kvar under sessionen och glöms när du stänger programmet.',
+  f6h: 'Eller bara chatta', f6p: 'Slå på Chat så är Darkweb AI en vanlig AI-chatt på din egen dator. Den söker inte och behöver inte Tor.',
+  admH: 'Inga administratörsrättigheter?', admP: 'Vi kan lägga till ett installationsprogram för VeraCrypt som startar när du öppnar Darkweb AI på en dator som saknar VeraCrypt. En administratör måste godkänna installationen en gång. Sedan kan du använda minnet på den datorn utan administratörsrättigheter.',
+  encH: 'Vill du ha hela minnet krypterat?', encP: 'Vi kan kryptera så gott som allt, antingen som ett vanligt VeraCrypt-valv eller med ett dolt valv inuti ett annat, så att det inte syns att det finns. Bara de små filerna som startar programmet ligger utanför.',
+  lEnc: 'Kryptering', std: 'Standardvalv', full: 'Nästan hela minnet', hid: 'Nästan hela minnet, dolt valv', inst: 'Lägg till VeraCrypt-installation',
   projTitle: 'Det här är projektet',
   projText: 'Onionsidor är svåra att söka bland: sökmotorer kommer och går, och träffarna är fulla av skräp. Darkweb AI frågar flera motorer samtidigt, läser sidorna och svarar på vanligt språk. AI:n körs på din egen dator, inte i en molntjänst.',
   s1h: 'Lås upp', s1p: 'Starta programmet från minnet och skriv ditt lösenord. AI:n, verktygen och inställningarna ligger i ett VeraCrypt-valv med AES-256-kryptering.',
@@ -42,9 +49,9 @@ sv: {
   size32: 'Darkweb AI med gott om plats över, eller flera modeller upp till mellanstorlek (cirka 9 GB).',
   size256: 'Ett helt bibliotek, även stora modeller på 40 GB eller mer. De kräver en kraftfull dator.',
   sizeNote: 'Modellstorlekarna är ungefärliga och gäller komprimerade versioner (4 bitar). Det användbara utrymmet är alltid lite mindre än storleken på etiketten.',
-  reqH: 'Det här behöver du', req1: 'En Windows-dator med administratörsrättigheter, för Darkweb AI', req2: 'En ledig USB-port eller en SD-kortläsare',
+  reqH: 'Det här behöver du', req1: 'En Windows-dator för Darkweb AI, med administratörsrättigheter eller VeraCrypt redan installerat', req2: 'En ledig USB-port eller en SD-kortläsare',
   req3: 'Tålamod med första svaret, som kan ta några minuter på en långsammare dator',
-  knowH: 'Bra att veta', know1: 'Utrymmet utanför valvet är inte krypterat. Den som har minnet kan läsa filer som sparats där.',
+  knowH: 'Bra att veta', know1: 'På ett standardminne är utrymmet utanför valvet inte krypterat. Den som har minnet kan läsa filer som sparats där.',
   know2: 'Om du använder en extern AI-tjänst eller MCP-server får den det du skickar, utanför Tor.',
   know3: 'Inget verktyg gör dig helt anonym. Vad du skriver och klickar på spelar fortfarande roll.',
   shopTitle: 'Beställ', shopText: 'Välj vad du vill ha och skicka beställningen med e-post. Vi svarar med totalpris, frakt och hur du betalar. Inget är bindande förrän du har godkänt det svaret.',
@@ -70,8 +77,14 @@ fi: {
   heroTitle: 'Yksityinen tekoäly pimeään verkkoon, USB-tikulla',
   heroText: 'Kytke tikku, kirjoita salasanasi ja kysy. Darkweb AI sisältää oman tekoälymallin, Torin ja hakuagentin, joka etsii puolestasi onion-sivustoilta.',
   heroOrder: 'Tilaa tikku', heroMore: 'Katso, miten se toimii',
-  picAlt: 'Halkaistu sipuli, jonka vartena on USB-liitin. Kerrokset ulkoa sisään: salasanasi, salattu holvi, Tor ja paikallinen tekoäly.',
-  ring1: 'Salasanasi', ring2: 'Salattu holvi', ring3: 'Tor', ring4: 'Oma tekoäly',
+  picAlt: 'Darkweb AI:n logo', capH: 'Kaikki on tikulla', capP: 'Tekoälymalli, Tor ja hakuagentti yhdessä holvissa',
+  fact1: 'holvin salaus', fact2: 'hakukonetta', fact3: 'gigatavua, USB tai SD',
+  ePro: 'Projekti', eSt: 'Muistit', eSh: 'Kauppa', eCo: 'Yhteys',
+  f5h: 'Lisää tilapäinen hakukone', f5p: 'Löysitkö uuden hakukoneen? Lisää sen osoite ja käytä sitä heti. Se on käytössä istunnon ajan ja unohtuu, kun suljet ohjelman.',
+  f6h: 'Tai vain keskustele', f6p: 'Ota Chat käyttöön, niin Darkweb AI on tavallinen tekoälychat omalla tietokoneellasi. Se ei hae mitään eikä tarvitse Toria.',
+  admH: 'Eikö sinulla ole järjestelmänvalvojan oikeuksia?', admP: 'Voimme lisätä VeraCryptin asennusohjelman, joka käynnistyy, kun avaat Darkweb AI:n tietokoneella, jossa ei ole VeraCryptiä. Järjestelmänvalvojan on hyväksyttävä asennus kerran. Sen jälkeen voit käyttää tikkua kyseisellä tietokoneella ilman järjestelmänvalvojan oikeuksia.',
+  encH: 'Haluatko koko tikun salatuksi?', encP: 'Voimme salata lähes koko tikun joko tavallisena VeraCrypt-holvina tai toisen holvin sisään piilotettuna holvina, jolloin sen olemassaoloa ei näe. Vain ohjelman käynnistävät pienet tiedostot jäävät ulkopuolelle.',
+  lEnc: 'Salaus', std: 'Vakioholvi', full: 'Lähes koko tikku', hid: 'Lähes koko tikku, piilotettu holvi', inst: 'Lisää VeraCryptin asennusohjelma',
   projTitle: 'Mistä projektissa on kyse',
   projText: 'Onion-sivustoilta on vaikea hakea: hakukoneita tulee ja menee, ja tulokset ovat täynnä roskaa. Darkweb AI kysyy usealta hakukoneelta yhtä aikaa, lukee sivut ja vastaa selkeällä kielellä. Tekoäly toimii omalla tietokoneellasi, ei pilvipalvelussa.',
   s1h: 'Avaa lukitus', s1p: 'Käynnistä ohjelma tikulta ja kirjoita salasanasi. Tekoäly, työkalut ja asetukset ovat VeraCrypt-holvissa, joka on salattu AES-256:lla.',
@@ -90,9 +103,9 @@ fi: {
   size32: 'Darkweb AI ja reilusti tilaa, tai useita malleja keskikokoisiin asti (noin 9 Gt).',
   size256: 'Kokonainen kirjasto, myös suuria, vähintään 40 Gt:n malleja. Ne vaativat tehokkaan tietokoneen.',
   sizeNote: 'Mallien koot ovat arvioita pakatuista (4-bittisistä) versioista. Käytettävissä oleva tila on aina hieman pienempi kuin etiketissä.',
-  reqH: 'Mitä tarvitset', req1: 'Windows-tietokone ja järjestelmänvalvojan oikeudet Darkweb AI:ta varten', req2: 'Vapaa USB-portti tai SD-kortinlukija',
+  reqH: 'Mitä tarvitset', req1: 'Windows-tietokone Darkweb AI:ta varten sekä järjestelmänvalvojan oikeudet tai valmiiksi asennettu VeraCrypt', req2: 'Vapaa USB-portti tai SD-kortinlukija',
   req3: 'Kärsivällisyyttä: ensimmäinen vastaus voi kestää hitaalla koneella muutaman minuutin',
-  knowH: 'Hyvä tietää', know1: 'Holvin ulkopuolinen tila ei ole salattu. Kuka tahansa, jolla on tikku, voi lukea sinne tallennetut tiedostot.',
+  knowH: 'Hyvä tietää', know1: 'Vakiotikussa holvin ulkopuolinen tila ei ole salattu. Kuka tahansa, jolla on tikku, voi lukea sinne tallennetut tiedostot.',
   know2: 'Jos käytät ulkoista tekoälypalvelua tai MCP-palvelinta, se saa lähettämäsi tiedot Torin ulkopuolella.',
   know3: 'Mikään työkalu ei tee sinusta täysin nimetöntä. Sillä, mitä kirjoitat ja napsautat, on yhä merkitystä.',
   shopTitle: 'Tilaa', shopText: 'Kokoa haluamasi tilaus ja lähetä se sähköpostilla. Vastaamme ja kerromme kokonaishinnan, toimituskulut ja maksutavan. Mikään ei sido sinua ennen kuin olet hyväksynyt vastauksen.',
@@ -125,7 +138,7 @@ const unit = () => lang === 'fi' ? 'Gt' : 'GB';
 const say = k => { $('#status').textContent = k ? t(k) : ''; };
 
 const line = i => `${i.qty} × ${i.product === 'dw' ? 'Darkweb AI' : t('p2h')}, ${t(i.form)}, ${i.size} ${unit()}` +
-  (i.product === 'ai' ? ` (${i.models.length ? t('models') + ': ' + i.models.join(', ') : t('suggest')})` : '');
+  (i.product === 'ai' ? ` (${i.models.length ? t('models') + ': ' + i.models.join(', ') : t('suggest')})` : ` (${t(i.enc)}${i.inst ? '; ' + t('inst') : ''})`);
 
 function drawCart() {
   $('#cart').replaceChildren(...cart.map((item, n) => {
@@ -156,6 +169,7 @@ function setLang(l) {
   lang = T[l] ? l : 'en';
   document.documentElement.lang = lang;
   nodes.forEach(n => { n.textContent = t(n.dataset.t); });
+  $('[data-alt]').alt = t('picAlt');
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   say(); drawSizes(); drawCart();
 }
@@ -165,12 +179,13 @@ const order = () => [t('hello'), '', ...cart.map(i => '- ' + line(i)), '', `${t(
 const ready = () => { if ($('#country').value.trim()) return true; say('needCountry'); $('#country').focus(); return false; };
 
 document.querySelectorAll('[data-lang]').forEach(b => { b.onclick = () => { setLang(b.dataset.lang); store.set('lang', lang); }; });
-$('#form').onchange = () => { $('#models').hidden = $('#form').elements.product.value !== 'ai'; };
+$('#form').onchange = () => { const ai = $('#form').elements.product.value === 'ai'; $('#models').hidden = !ai; $('#extras').hidden = ai; };
 $('#form').onsubmit = e => {
   e.preventDefault();
   const f = new FormData(e.target);
-  const item = { product: f.get('product'), form: f.get('form'), size: f.get('size'), models: f.get('product') === 'ai' ? f.getAll('model') : [] };
-  const same = cart.find(c => ['product', 'form', 'size'].every(k => c[k] === item[k]) && c.models.join() === item.models.join());
+  const item = { product: f.get('product'), form: f.get('form'), size: f.get('size'), models: f.get('product') === 'ai' ? f.getAll('model') : [],
+    enc: f.get('product') === 'dw' ? f.get('enc') : '', inst: f.get('product') === 'dw' && f.has('inst') };
+  const same = cart.find(c => ['product', 'form', 'size', 'enc', 'inst'].every(k => c[k] === item[k]) && c.models.join() === item.models.join());
   if (same) same.qty += Number(f.get('qty')); else cart.push({ ...item, qty: Number(f.get('qty')) });
   drawCart(); say('added');
 };

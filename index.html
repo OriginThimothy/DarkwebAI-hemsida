@@ -5,19 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Darkweb AI</title>
 <meta name="description" content="Darkweb AI is an encrypted USB stick with its own local AI model, Tor and a search agent for onion sites. Order it, or a stick or SD card with the AI models you want.">
-<meta name="theme-color" content="#4b1237">
+<meta name="theme-color" content="#030712">
 <meta property="og:title" content="Darkweb AI">
 <meta property="og:description" content="A private AI and Tor search agent on an encrypted USB stick.">
+<meta property="og:image" content="https://darkwebai.net/logo.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://darkwebai.net/">
 <link rel="canonical" href="https://darkwebai.net/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main" data-t="skip">Skip to content</a>
 <header class="band top">
-  <a class="brand" href="#main">Darkweb AI</a>
+  <a class="brand" href="#main"><img src="logo.svg" alt="" width="38" height="38">Darkweb <span>AI</span></a>
   <nav aria-label="Main">
     <a href="#project" data-t="navProject">The project</a>
     <a href="#sticks" data-t="navSticks">The sticks</a>
@@ -37,36 +38,20 @@
     <h1 data-t="heroTitle">A private AI for the dark web, on a USB stick</h1>
     <p class="lead" data-t="heroText">Plug it in, type your password and ask. Darkweb AI carries its own AI model, Tor and a search agent that looks through onion sites for you.</p>
     <p class="actions"><a class="btn" href="#shop" data-t="heroOrder">Order a stick</a> <a class="quiet" href="#project" data-t="heroMore">See how it works</a></p>
+    <dl class="facts">
+      <div><dt>AES-256</dt><dd data-t="fact1">vault encryption</dd></div>
+      <div><dt>9+</dt><dd data-t="fact2">search engines</dd></div>
+      <div><dt>16–256</dt><dd data-t="fact3">gigabytes, USB or SD</dd></div>
+    </dl>
   </div>
-  <svg viewBox="40 0 520 620" role="img" aria-labelledby="pic">
-    <title id="pic" data-t="picAlt">An onion cut in half with a USB plug for a stem. Its layers, from the outside in: your password, the encrypted vault, Tor and the local AI.</title>
-    <defs>
-      <path id="bulb" d="M300 120C325 205 530 225 530 405C530 540 415 600 300 600C185 600 70 540 70 405C70 225 275 205 300 120Z"/>
-      <linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#f4eef2"/><stop offset="1" stop-color="#b9a9b4"/></linearGradient>
-    </defs>
-    <ellipse cx="300" cy="603" rx="190" ry="12" fill="#360b27"/>
-    <use href="#bulb" fill="#a52b63"/>
-    <path d="M300 120C325 205 530 225 530 405C530 540 415 600 300 600C440 560 480 480 470 390C455 270 325 235 300 120Z" fill="#84204f"/>
-    <g transform="translate(300 200) scale(.79) translate(-300 -200)"><use href="#bulb" fill="#f3bfd3"/></g>
-    <g transform="translate(300 200) scale(.74) translate(-300 -200)"><use href="#bulb" fill="#fbe6ee"/></g>
-    <g transform="translate(300 200) scale(.56) translate(-300 -200)"><use href="#bulb" fill="#e58fb2"/></g>
-    <g transform="translate(300 200) scale(.52) translate(-300 -200)"><use href="#bulb" fill="#f6cddd"/></g>
-    <g transform="translate(300 200) scale(.35) translate(-300 -200)"><use href="#bulb" fill="#ffc53d"/></g>
-    <rect x="236" y="104" width="128" height="62" rx="12" fill="#2a071e"/>
-    <rect x="236" y="104" width="40" height="62" rx="12" fill="#5d2046"/>
-    <rect x="248" y="8" width="104" height="100" rx="5" fill="url(#steel)"/>
-    <rect x="264" y="36" width="26" height="26" rx="2" fill="#4b1237"/>
-    <rect x="310" y="36" width="26" height="26" rx="2" fill="#4b1237"/>
-    <g text-anchor="middle" font-weight="700" font-size="22">
-      <text x="300" y="562" fill="#fff" data-t="ring1">Your password</text>
-      <text x="300" y="466" fill="#4b1237" data-t="ring2">Encrypted vault</text>
-      <text x="300" y="377" fill="#4b1237" data-t="ring3">Tor</text>
-      <text x="300" y="288" fill="#2a071e" font-size="20" data-t="ring4">Local AI</text>
-    </g>
-  </svg>
+  <figure>
+    <img src="logo.svg" width="1024" height="1024" alt="Darkweb AI logo" data-alt="picAlt">
+    <figcaption><b data-t="capH">Everything on the stick</b><span data-t="capP">AI model, Tor and search agent in one vault</span></figcaption>
+  </figure>
 </section>
 
 <section class="band" id="project">
+  <p class="eye" data-t="ePro">The project</p>
   <h2 data-t="projTitle">What the project is</h2>
   <p class="lead" data-t="projText">Onion sites are hard to search: engines come and go, and results are full of junk. Darkweb AI asks several engines at once, reads the pages and answers in plain language. The AI runs on your own computer, not in a cloud service.</p>
   <ol class="steps">
@@ -76,13 +61,15 @@
   </ol>
 </section>
 
-<section class="band plum">
+<section class="band alt">
   <h2 data-t="featTitle">What you can do with it</h2>
   <dl class="feats">
     <div><dt data-t="f1h">Search many engines together</dt><dd data-t="f1p">Ahmia, Torch, Tordex, OnionSearch and others are searched in parallel. You tick the ones you want.</dd></div>
     <div><dt data-t="f2h">Read and crawl onion pages</dt><dd data-t="f2p">Fetch a page as text, collect its links or follow them further.</dd></div>
     <div><dt data-t="f3h">Choose your AI</dt><dd data-t="f3p">Use the model on the stick, or your own API key for services such as OpenRouter, OpenAI, Anthropic or Mistral.</dd></div>
     <div><dt data-t="f4h">Tune it</dt><dd data-t="f4p">Set the temperature, answer length and system prompt, and connect MCP servers for more tools.</dd></div>
+    <div><dt data-t="f5h">Add a temporary search engine</dt><dd data-t="f5p">Found a new engine? Add its address and use it right away. It is there for that session and forgotten when you close the program.</dd></div>
+    <div><dt data-t="f6h">Or just chat</dt><dd data-t="f6p">Turn on Chat and Darkweb AI is an ordinary AI chat on your own computer. It does not search and does not need Tor.</dd></div>
   </dl>
   <div class="rule">
     <h3 data-t="ruleH">One rule that cannot be switched off</h3>
@@ -91,23 +78,27 @@
 </section>
 
 <section class="band" id="sticks">
+  <p class="eye" data-t="eSt">The sticks</p>
   <h2 data-t="sizeTitle">Which size fits what</h2>
   <p class="lead" data-t="sizeText">Every size comes as a USB stick or an SD card. A larger one holds more and bigger AI models, but your computer's memory decides which of them run well.</p>
   <div class="sizes" id="sizes"></div>
   <p class="note" data-t="sizeNote">Model sizes are approximate, for compressed (4-bit) versions. Usable space is always a little less than the size on the label.</p>
   <div class="two">
     <div><h3 data-t="reqH">What you need</h3><ul>
-      <li data-t="req1">A Windows computer with administrator rights, for Darkweb AI</li>
+      <li data-t="req1">A Windows computer for Darkweb AI, with administrator rights or VeraCrypt already installed</li>
       <li data-t="req2">A free USB port or an SD card reader</li>
       <li data-t="req3">Patience with the first answer, which can take a few minutes on a slower computer</li></ul></div>
     <div><h3 data-t="knowH">Good to know</h3><ul>
-      <li data-t="know1">Space outside the vault is not encrypted. Anyone holding the stick can read files saved there.</li>
+      <li data-t="know1">On a standard stick, space outside the vault is not encrypted. Anyone holding the stick can read files saved there.</li>
       <li data-t="know2">If you use an outside AI service or MCP server, it receives what you send it, outside Tor.</li>
       <li data-t="know3">No tool makes you completely anonymous. What you type and click still matters.</li></ul></div>
+    <div><h3 data-t="admH">No administrator rights?</h3><p data-t="admP">We can add a VeraCrypt installer that starts when you open Darkweb AI on a computer without VeraCrypt. An administrator has to approve the installation once. After that you can use the stick on that computer without administrator rights.</p></div>
+    <div><h3 data-t="encH">Want the whole stick encrypted?</h3><p data-t="encP">We can encrypt almost all of it, either as an ordinary VeraCrypt vault or with a hidden vault inside another one, so that it cannot be seen that it exists. Only the small files that start the program stay outside.</p></div>
   </div>
 </section>
 
-<section class="band pink" id="shop">
+<section class="band alt" id="shop">
+  <p class="eye" data-t="eSh">Shop</p>
   <h2 data-t="shopTitle">Order</h2>
   <p class="lead" data-t="shopText">Put together what you want and send the order by email. We reply with the total price, shipping and how to pay. Nothing is binding until you have accepted that reply.</p>
   <div class="shop">
@@ -124,6 +115,12 @@
         <label><input type="radio" name="size" value="16" checked><span>16 GB</span></label>
         <label><input type="radio" name="size" value="32"><span>32 GB</span></label>
         <label><input type="radio" name="size" value="256"><span>256 GB</span></label>
+      </fieldset>
+      <fieldset class="pick" id="extras"><legend data-t="lEnc">Encryption</legend>
+        <label><input type="radio" name="enc" value="std" checked><span data-t="std">Standard vault</span></label>
+        <label><input type="radio" name="enc" value="full"><span data-t="full">Almost the whole stick</span></label>
+        <label><input type="radio" name="enc" value="hid"><span data-t="hid">Almost the whole stick, hidden vault</span></label>
+        <label><input type="checkbox" name="inst" value="1"><span data-t="inst">Add the VeraCrypt installer</span></label>
       </fieldset>
       <fieldset class="pick" id="models" hidden><legend data-t="lModels">AI models</legend>
         <label><input type="checkbox" name="model" value="Llama"><span>Llama</span></label>
@@ -154,13 +151,14 @@
 </section>
 
 <section class="band" id="contact">
+  <p class="eye" data-t="eCo">Contact</p>
   <h2 data-t="contactH">Questions?</h2>
   <p class="lead" data-t="contactP">Write in English, Swedish or Finnish about the project, a special size or a model that is not listed.</p>
   <p><a class="mail" href="mailto:admin@soberhackingtools.com">admin@soberhackingtools.com</a></p>
 </section>
 </main>
 
-<footer class="band plum">
+<footer class="band">
   <div><h2 data-t="sobH">Made by SoberHackingTools</h2>
   <p data-t="sobP">SoberHackingTools makes tools for security testing and education: portable USB sticks and SD cards, custom apps, scripts and browser-based security checks for authorised, ethical use.</p>
   <p><a class="btn" href="https://soberhackingtools.com" data-t="sobL">Visit soberhackingtools.com</a></p></div>
