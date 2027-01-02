@@ -21,19 +21,18 @@ en: {
 sv: {
   skip: 'Hoppa till innehållet', navProject: 'Projektet', navSticks: 'Minnena', navShop: 'Beställ', navContact: 'Kontakt',
   heroTitle: 'En privat AI för dark web, på ett USB-minne',
-  heroText: 'Sätt i det, skriv ditt lösenord och fråga. Darkweb AI har en egen AI-modell, Tor och en sökagent som letar igenom onionsidor åt dig.',
+  heroText: 'Sätt i det, skriv din 10-siffriga kod och fråga. Darkweb AI har en egen AI-modell, Tor och en sökagent som letar igenom onionsidor åt dig. Ingen installation och inga administratörsrättigheter behövs.',
   heroOrder: 'Beställ ett minne', heroMore: 'Se hur det fungerar',
-  picAlt: 'Darkweb AI:s logotyp', capH: 'Allt finns på minnet', capP: 'AI-modell, Tor och sökagent i ett valv',
-  fact1: 'kryptering av valvet', fact2: 'sökmotorer', fact3: 'gigabyte, USB eller SD',
+  picAlt: 'Darkweb AI:s logotyp', capH: 'Allt finns på minnet', capP: 'AI-modell, Tor och sökagent, allt krypterat',
+  fact1: 'kryptering', fact2: 'sökmotorer', fact3: 'gigabyte, USB eller SD',
   ePro: 'Projektet', eSt: 'Minnena', eSh: 'Butik', eCo: 'Kontakt',
   f5h: 'Lägg till en tillfällig sökmotor', f5p: 'Hittat en ny sökmotor? Lägg in adressen och använd den direkt. Den finns kvar under sessionen och glöms när du stänger programmet.',
   f6h: 'Eller bara chatta', f6p: 'Slå på Chat så är Darkweb AI en vanlig AI-chatt på din egen dator. Den söker inte och behöver inte Tor.',
-  admH: 'Inga administratörsrättigheter?', admP: 'Vi kan lägga till ett installationsprogram för VeraCrypt som startar när du öppnar Darkweb AI på en dator som saknar VeraCrypt. En administratör måste godkänna installationen en gång. Sedan kan du använda minnet på den datorn utan administratörsrättigheter.',
-  encH: 'Vill du ha hela minnet krypterat?', encP: 'Vi kan kryptera så gott som allt, antingen som ett vanligt VeraCrypt-valv eller med ett dolt valv inuti ett annat, så att det inte syns att det finns. Bara de små filerna som startar programmet ligger utanför.',
-  lEnc: 'Kryptering', std: 'Standardvalv', full: 'Nästan hela minnet', hid: 'Nästan hela minnet, dolt valv', inst: 'Lägg till VeraCrypt-installation',
+  admH: 'Inga administratörsrättigheter behövs', admP: 'Inget behöver installeras, så du kan flytta minnet mellan datorer. Det enda kravet är att datorn tillåter program från USB-minnen, vilket en del arbetsplatser och skolor spärrar.',
+  encH: 'Så är minnet krypterat', encP: 'Minnet använder AES-256, samma krypteringsalgoritm som VeraCrypt använder som standard, i vårt eget program som inte behöver VeraCrypt. Bara de små filerna som startar det är okrypterade. Din unika kod ligger i en textfil på minnet. Skriv av den och radera filen, för den som har både minnet och koden kan öppna det. En borttappad kod går inte att återskapa.',
   projTitle: 'Det här är projektet',
   projText: 'Onionsidor är svåra att söka bland: sökmotorer kommer och går, och träffarna är fulla av skräp. Darkweb AI frågar flera motorer samtidigt, läser sidorna och svarar på vanligt språk. AI:n körs på din egen dator, inte i en molntjänst.',
-  s1h: 'Lås upp', s1p: 'Starta programmet från minnet och skriv ditt lösenord. AI:n, verktygen och inställningarna ligger i ett VeraCrypt-valv med AES-256-kryptering.',
+  s1h: 'Lås upp', s1p: 'Starta programmet från minnet och skriv din 10-siffriga kod. AI:n, verktygen och inställningarna ligger på minnet med AES-256-kryptering.',
   s2h: 'Fråga', s2p: 'Skriv din fråga i webbläsarfönstret som öppnas. Välj Chat för att bara prata med AI:n, eller låt den söka.',
   s3h: 'Få svar', s3p: 'Agenten söker genom Tor, öppnar sidorna som verkar relevanta och visar vilka sidor svaret kommer från.',
   featTitle: 'Det här kan du göra',
@@ -49,13 +48,13 @@ sv: {
   size32: 'Darkweb AI med gott om plats över, eller flera modeller upp till mellanstorlek (cirka 9 GB).',
   size256: 'Ett helt bibliotek, även stora modeller på 40 GB eller mer. De kräver en kraftfull dator.',
   sizeNote: 'Modellstorlekarna är ungefärliga och gäller komprimerade versioner (4 bitar). Det användbara utrymmet är alltid lite mindre än storleken på etiketten.',
-  reqH: 'Det här behöver du', req1: 'En dator med 64-bitars Windows 10 eller 11 för Darkweb AI, och administratörsrättigheter eller VeraCrypt redan installerat', req2: 'En ledig USB-port eller en SD-kortläsare',
+  reqH: 'Det här behöver du', req1: 'En dator med 64-bitars Windows 10 eller 11 och cirka 7 GB ledigt diskutrymme för Darkweb AI. Administratörsrättigheter behövs inte', req2: 'En ledig USB-port eller en SD-kortläsare',
   req3: 'Tålamod med första svaret, som kan ta några minuter på en långsammare dator',
-  knowH: 'Bra att veta', know1: 'På ett standardminne är utrymmet utanför valvet inte krypterat. Den som har minnet kan läsa filer som sparats där.',
+  knowH: 'Bra att veta', know1: 'Medan du använder minnet packas filerna upp på datorn, och de raderas när du avslutar. Raderade filer kan ibland återskapas, så använd en dator du litar på. Filer som du själv sparar på minnet krypteras inte.',
   know2: 'Om du använder en extern AI-tjänst eller MCP-server får den det du skickar, utanför Tor.',
   know3: 'Inget verktyg gör dig helt anonym. Vad du skriver och klickar på spelar fortfarande roll.',
   shopTitle: 'Beställ', shopText: 'Välj vad du vill ha och skicka beställningen med e-post. Vi svarar med totalpris, frakt och hur du betalar. Inget är bindande förrän du har godkänt det svaret.',
-  lProduct: 'Produkt', p1: 'För entusiaster: hela paketet med AI, Tor och sökagent i ett krypterat valv.', p1price: 'Från 1 099 kr / 109 €',
+  lProduct: 'Produkt', p1: 'För entusiaster: hela paketet med AI, Tor och sökagent, krypterat och öppnas med din egen kod.', p1price: 'Från 1 099 kr / 109 €',
   p2h: 'AI-modeller att ta med', p2: 'Ett minne eller kort med de öppna AI-modeller du väljer, för användning utan internet. Utan Tor och sökagent.', p2price: 'Pris på förfrågan',
   lForm: 'Typ', usb: 'USB-minne', sd: 'SD-kort', lSize: 'Storlek', lModels: 'AI-modeller',
   modelHint: 'Lämna alla tomma så föreslår vi modeller som passar din dator.', lQty: 'Antal', add: 'Lägg till',
@@ -75,19 +74,18 @@ sv: {
 fi: {
   skip: 'Siirry sisältöön', navProject: 'Projekti', navSticks: 'Muistit', navShop: 'Tilaa', navContact: 'Yhteys',
   heroTitle: 'Yksityinen tekoäly pimeään verkkoon, USB-tikulla',
-  heroText: 'Kytke tikku, kirjoita salasanasi ja kysy. Darkweb AI sisältää oman tekoälymallin, Torin ja hakuagentin, joka etsii puolestasi onion-sivustoilta.',
+  heroText: 'Kytke tikku, kirjoita 10-numeroinen koodisi ja kysy. Darkweb AI sisältää oman tekoälymallin, Torin ja hakuagentin, joka etsii puolestasi onion-sivustoilta. Asennusta tai järjestelmänvalvojan oikeuksia ei tarvita.',
   heroOrder: 'Tilaa tikku', heroMore: 'Katso, miten se toimii',
-  picAlt: 'Darkweb AI:n logo', capH: 'Kaikki on tikulla', capP: 'Tekoälymalli, Tor ja hakuagentti yhdessä holvissa',
-  fact1: 'holvin salaus', fact2: 'hakukonetta', fact3: 'gigatavua, USB tai SD',
+  picAlt: 'Darkweb AI:n logo', capH: 'Kaikki on tikulla', capP: 'Tekoälymalli, Tor ja hakuagentti, kaikki salattuna',
+  fact1: 'salaus', fact2: 'hakukonetta', fact3: 'gigatavua, USB tai SD',
   ePro: 'Projekti', eSt: 'Muistit', eSh: 'Kauppa', eCo: 'Yhteys',
   f5h: 'Lisää tilapäinen hakukone', f5p: 'Löysitkö uuden hakukoneen? Lisää sen osoite ja käytä sitä heti. Se on käytössä istunnon ajan ja unohtuu, kun suljet ohjelman.',
   f6h: 'Tai vain keskustele', f6p: 'Ota Chat käyttöön, niin Darkweb AI on tavallinen tekoälychat omalla tietokoneellasi. Se ei hae mitään eikä tarvitse Toria.',
-  admH: 'Eikö sinulla ole järjestelmänvalvojan oikeuksia?', admP: 'Voimme lisätä VeraCryptin asennusohjelman, joka käynnistyy, kun avaat Darkweb AI:n tietokoneella, jossa ei ole VeraCryptiä. Järjestelmänvalvojan on hyväksyttävä asennus kerran. Sen jälkeen voit käyttää tikkua kyseisellä tietokoneella ilman järjestelmänvalvojan oikeuksia.',
-  encH: 'Haluatko koko tikun salatuksi?', encP: 'Voimme salata lähes koko tikun joko tavallisena VeraCrypt-holvina tai toisen holvin sisään piilotettuna holvina, jolloin sen olemassaoloa ei näe. Vain ohjelman käynnistävät pienet tiedostot jäävät ulkopuolelle.',
-  lEnc: 'Salaus', std: 'Vakioholvi', full: 'Lähes koko tikku', hid: 'Lähes koko tikku, piilotettu holvi', inst: 'Lisää VeraCryptin asennusohjelma',
+  admH: 'Järjestelmänvalvojan oikeuksia ei tarvita', admP: 'Mitään ei tarvitse asentaa, joten voit siirtää tikkua tietokoneelta toiselle. Ainoa vaatimus on, että tietokone sallii ohjelmien käynnistämisen USB-tikulta. Jotkin työpaikat ja koulut estävät sen.',
+  encH: 'Näin tikku on salattu', encP: 'Tikku käyttää AES-256:ta, samaa salausalgoritmia kuin VeraCrypt oletuksena, omassa ohjelmassamme, joka ei tarvitse VeraCryptiä. Vain ohjelman käynnistävät pienet tiedostot ovat salaamattomia. Yksilöllinen koodisi on tikulla tekstitiedostossa. Kirjoita se muistiin ja poista tiedosto, sillä kuka tahansa, jolla on sekä tikku että koodi, voi avata sen. Kadonnutta koodia ei voi palauttaa.',
   projTitle: 'Mistä projektissa on kyse',
   projText: 'Onion-sivustoilta on vaikea hakea: hakukoneita tulee ja menee, ja tulokset ovat täynnä roskaa. Darkweb AI kysyy usealta hakukoneelta yhtä aikaa, lukee sivut ja vastaa selkeällä kielellä. Tekoäly toimii omalla tietokoneellasi, ei pilvipalvelussa.',
-  s1h: 'Avaa lukitus', s1p: 'Käynnistä ohjelma tikulta ja kirjoita salasanasi. Tekoäly, työkalut ja asetukset ovat VeraCrypt-holvissa, joka on salattu AES-256:lla.',
+  s1h: 'Avaa lukitus', s1p: 'Käynnistä ohjelma tikulta ja kirjoita 10-numeroinen koodisi. Tekoäly, työkalut ja asetukset ovat tikulla AES-256-salattuina.',
   s2h: 'Kysy', s2p: 'Kirjoita kysymyksesi avautuvaan selainikkunaan. Valitse Chat, jos haluat vain keskustella tekoälyn kanssa, tai anna sen hakea.',
   s3h: 'Saat vastauksen', s3p: 'Agentti hakee Torin kautta, avaa olennaisilta vaikuttavat sivut ja näyttää, miltä sivustoilta vastaus on peräisin.',
   featTitle: 'Mitä sillä voi tehdä',
@@ -103,13 +101,13 @@ fi: {
   size32: 'Darkweb AI ja reilusti tilaa, tai useita malleja keskikokoisiin asti (noin 9 Gt).',
   size256: 'Kokonainen kirjasto, myös suuria, vähintään 40 Gt:n malleja. Ne vaativat tehokkaan tietokoneen.',
   sizeNote: 'Mallien koot ovat arvioita pakatuista (4-bittisistä) versioista. Käytettävissä oleva tila on aina hieman pienempi kuin etiketissä.',
-  reqH: 'Mitä tarvitset', req1: 'Tietokone, jossa on 64-bittinen Windows 10 tai 11, Darkweb AI:ta varten sekä järjestelmänvalvojan oikeudet tai valmiiksi asennettu VeraCrypt', req2: 'Vapaa USB-portti tai SD-kortinlukija',
+  reqH: 'Mitä tarvitset', req1: 'Darkweb AI:ta varten tietokone, jossa on 64-bittinen Windows 10 tai 11 ja noin 7 Gt vapaata levytilaa. Järjestelmänvalvojan oikeuksia ei tarvita', req2: 'Vapaa USB-portti tai SD-kortinlukija',
   req3: 'Kärsivällisyyttä: ensimmäinen vastaus voi kestää hitaalla koneella muutaman minuutin',
-  knowH: 'Hyvä tietää', know1: 'Vakiotikussa holvin ulkopuolinen tila ei ole salattu. Kuka tahansa, jolla on tikku, voi lukea sinne tallennetut tiedostot.',
+  knowH: 'Hyvä tietää', know1: 'Käytön aikana tiedostot puretaan tietokoneelle ja poistetaan, kun lopetat. Poistettuja tiedostoja voi joskus palauttaa, joten käytä tietokonetta, johon luotat. Itse tikulle tallentamiasi tiedostoja ei salata.',
   know2: 'Jos käytät ulkoista tekoälypalvelua tai MCP-palvelinta, se saa lähettämäsi tiedot Torin ulkopuolella.',
   know3: 'Mikään työkalu ei tee sinusta täysin nimetöntä. Sillä, mitä kirjoitat ja napsautat, on yhä merkitystä.',
   shopTitle: 'Tilaa', shopText: 'Kokoa haluamasi tilaus ja lähetä se sähköpostilla. Vastaamme ja kerromme kokonaishinnan, toimituskulut ja maksutavan. Mikään ei sido sinua ennen kuin olet hyväksynyt vastauksen.',
-  lProduct: 'Tuote', p1: 'Harrastajille: täydellinen paketti, jossa tekoäly, Tor ja hakuagentti ovat salatussa holvissa.', p1price: 'Alkaen 1 099 SEK / 109 €',
+  lProduct: 'Tuote', p1: 'Harrastajille: täydellinen paketti, jossa ovat tekoäly, Tor ja hakuagentti. Se on salattu ja avataan omalla koodillasi.', p1price: 'Alkaen 1 099 SEK / 109 €',
   p2h: 'Tekoälymallit mukaan', p2: 'Tikku tai kortti, jolla ovat valitsemasi avoimet tekoälymallit käytettäväksi ilman internetiä. Ei sisällä Toria eikä hakuagenttia.', p2price: 'Hinta pyynnöstä',
   lForm: 'Tyyppi', usb: 'USB-tikku', sd: 'SD-kortti', lSize: 'Koko', lModels: 'Tekoälymallit',
   modelHint: 'Jätä kaikki valitsematta, niin ehdotamme tietokoneellesi sopivia malleja.', lQty: 'Määrä', add: 'Lisää tilaukseen',
@@ -138,7 +136,7 @@ const unit = () => lang === 'fi' ? 'Gt' : 'GB';
 const say = k => { $('#status').textContent = k ? t(k) : ''; };
 
 const line = i => `${i.qty} × ${i.product === 'dw' ? 'Darkweb AI' : t('p2h')}, ${t(i.form)}, ${i.size} ${unit()}` +
-  (i.product === 'ai' ? ` (${i.models.length ? t('models') + ': ' + i.models.join(', ') : t('suggest')})` : ` (${t(i.enc)}${i.inst ? '; ' + t('inst') : ''})`);
+  (i.product === 'ai' ? ` (${i.models.length ? t('models') + ': ' + i.models.join(', ') : t('suggest')})` : '');
 
 function drawCart() {
   $('#cart').replaceChildren(...cart.map((item, n) => {
@@ -179,13 +177,12 @@ const order = () => [t('hello'), '', ...cart.map(i => '- ' + line(i)), '', `${t(
 const ready = () => { if ($('#country').value.trim()) return true; say('needCountry'); $('#country').focus(); return false; };
 
 document.querySelectorAll('[data-lang]').forEach(b => { b.onclick = () => { setLang(b.dataset.lang); store.set('lang', lang); }; });
-$('#form').onchange = () => { const ai = $('#form').elements.product.value === 'ai'; $('#models').hidden = !ai; $('#extras').hidden = ai; };
+$('#form').onchange = () => { const ai = $('#form').elements.product.value === 'ai'; $('#models').hidden = !ai; };
 $('#form').onsubmit = e => {
   e.preventDefault();
   const f = new FormData(e.target);
-  const item = { product: f.get('product'), form: f.get('form'), size: f.get('size'), models: f.get('product') === 'ai' ? f.getAll('model') : [],
-    enc: f.get('product') === 'dw' ? f.get('enc') : '', inst: f.get('product') === 'dw' && f.has('inst') };
-  const same = cart.find(c => ['product', 'form', 'size', 'enc', 'inst'].every(k => c[k] === item[k]) && c.models.join() === item.models.join());
+  const item = { product: f.get('product'), form: f.get('form'), size: f.get('size'), models: f.get('product') === 'ai' ? f.getAll('model') : [] };
+  const same = cart.find(c => ['product', 'form', 'size'].every(k => c[k] === item[k]) && c.models.join() === item.models.join());
   if (same) same.qty += Number(f.get('qty')); else cart.push({ ...item, qty: Number(f.get('qty')) });
   drawCart(); say('added');
 };

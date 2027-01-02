@@ -36,17 +36,17 @@
 <section class="band hero">
   <div>
     <h1 data-t="heroTitle">A private AI for the dark web, on a USB stick</h1>
-    <p class="lead" data-t="heroText">Plug it in, type your password and ask. Darkweb AI carries its own AI model, Tor and a search agent that looks through onion sites for you.</p>
+    <p class="lead" data-t="heroText">Plug it in, type your 10-digit code and ask. Darkweb AI carries its own AI model, Tor and a search agent that looks through onion sites for you. No installation and no administrator rights needed.</p>
     <p class="actions"><a class="btn" href="#shop" data-t="heroOrder">Order a stick</a> <a class="quiet" href="#project" data-t="heroMore">See how it works</a></p>
     <dl class="facts">
-      <div><dt>AES-256</dt><dd data-t="fact1">vault encryption</dd></div>
+      <div><dt>AES-256</dt><dd data-t="fact1">encryption</dd></div>
       <div><dt>9+</dt><dd data-t="fact2">search engines</dd></div>
       <div><dt>16–256</dt><dd data-t="fact3">gigabytes, USB or SD</dd></div>
     </dl>
   </div>
   <figure>
     <img src="logo.svg" width="1024" height="1024" alt="Darkweb AI logo" data-alt="picAlt">
-    <figcaption><b data-t="capH">Everything on the stick</b><span data-t="capP">AI model, Tor and search agent in one vault</span></figcaption>
+    <figcaption><b data-t="capH">Everything on the stick</b><span data-t="capP">AI model, Tor and search agent, all encrypted</span></figcaption>
   </figure>
 </section>
 
@@ -55,7 +55,7 @@
   <h2 data-t="projTitle">What the project is</h2>
   <p class="lead" data-t="projText">Onion sites are hard to search: engines come and go, and results are full of junk. Darkweb AI asks several engines at once, reads the pages and answers in plain language. The AI runs on your own computer, not in a cloud service.</p>
   <ol class="steps">
-    <li><h3 data-t="s1h">Unlock</h3><p data-t="s1p">Start the program from the stick and type your password. The AI, the tools and the settings are kept in a VeraCrypt vault with AES-256 encryption.</p></li>
+    <li><h3 data-t="s1h">Unlock</h3><p data-t="s1p">Start the program from the stick and type your 10-digit code. The AI, the tools and the settings are stored on the stick with AES-256 encryption.</p></li>
     <li><h3 data-t="s2h">Ask</h3><p data-t="s2p">Write your question in the browser window that opens. Choose Chat to talk only with the AI, or let it search.</p></li>
     <li><h3 data-t="s3h">Get an answer</h3><p data-t="s3p">The agent searches through Tor, opens the pages that seem relevant and shows you which sites the answer came from.</p></li>
   </ol>
@@ -85,15 +85,15 @@
   <p class="note" data-t="sizeNote">Model sizes are approximate, for compressed (4-bit) versions. Usable space is always a little less than the size on the label.</p>
   <div class="two">
     <div><h3 data-t="reqH">What you need</h3><ul>
-      <li data-t="req1">A computer with 64-bit Windows 10 or 11 for Darkweb AI, with administrator rights or VeraCrypt already installed</li>
+      <li data-t="req1">A computer with 64-bit Windows 10 or 11 and about 7 GB of free disk space for Darkweb AI. Administrator rights are not needed</li>
       <li data-t="req2">A free USB port or an SD card reader</li>
       <li data-t="req3">Patience with the first answer, which can take a few minutes on a slower computer</li></ul></div>
     <div><h3 data-t="knowH">Good to know</h3><ul>
-      <li data-t="know1">On a standard stick, space outside the vault is not encrypted. Anyone holding the stick can read files saved there.</li>
+      <li data-t="know1">While you use it, the files are unpacked on the computer and deleted when you quit. Deleted files can sometimes be recovered, so use a computer you trust. Files you save on the stick yourself are not encrypted.</li>
       <li data-t="know2">If you use an outside AI service or MCP server, it receives what you send it, outside Tor.</li>
       <li data-t="know3">No tool makes you completely anonymous. What you type and click still matters.</li></ul></div>
-    <div><h3 data-t="admH">No administrator rights?</h3><p data-t="admP">We can add a VeraCrypt installer that starts when you open Darkweb AI on a computer without VeraCrypt. An administrator has to approve the installation once. After that you can use the stick on that computer without administrator rights.</p></div>
-    <div><h3 data-t="encH">Want the whole stick encrypted?</h3><p data-t="encP">We can encrypt almost all of it, either as an ordinary VeraCrypt vault or with a hidden vault inside another one, so that it cannot be seen that it exists. Only the small files that start the program stay outside.</p></div>
+    <div><h3 data-t="admH">No administrator rights needed</h3><p data-t="admP">Nothing has to be installed, so you can move the stick between computers. The only requirement is that the computer allows programs to run from a USB stick, which some workplaces and schools block.</p></div>
+    <div><h3 data-t="encH">How the stick is encrypted</h3><p data-t="encP">The stick uses AES-256, the same cipher that VeraCrypt uses by default, in our own program that needs no VeraCrypt. Only the small files that start it are unencrypted. Your unique code comes in a text file on the stick. Write it down and delete the file, because anyone who has both the stick and the code can open it. A lost code cannot be recovered.</p></div>
   </div>
 </section>
 
@@ -104,7 +104,7 @@
   <div class="shop">
     <form id="form">
       <fieldset class="prods"><legend data-t="lProduct">Product</legend>
-        <label><input type="radio" name="product" value="dw" checked><span><b>Darkweb AI</b><small data-t="p1">For enthusiasts: the complete kit with AI, Tor and search agent in an encrypted vault.</small><em data-t="p1price">From 1,099 SEK / €109</em></span></label>
+        <label><input type="radio" name="product" value="dw" checked><span><b>Darkweb AI</b><small data-t="p1">For enthusiasts: the complete kit with AI, Tor and search agent, encrypted and opened with your own code.</small><em data-t="p1price">From 1,099 SEK / €109</em></span></label>
         <label><input type="radio" name="product" value="ai"><span><b data-t="p2h">AI models to go</b><small data-t="p2">A stick or card with the open AI models you choose, for offline use. No Tor or search agent.</small><em data-t="p2price">Price on request</em></span></label>
       </fieldset>
       <fieldset class="pick"><legend data-t="lForm">Type</legend>
@@ -115,12 +115,6 @@
         <label><input type="radio" name="size" value="16" checked><span>16 GB</span></label>
         <label><input type="radio" name="size" value="32"><span>32 GB</span></label>
         <label><input type="radio" name="size" value="256"><span>256 GB</span></label>
-      </fieldset>
-      <fieldset class="pick" id="extras"><legend data-t="lEnc">Encryption</legend>
-        <label><input type="radio" name="enc" value="std" checked><span data-t="std">Standard vault</span></label>
-        <label><input type="radio" name="enc" value="full"><span data-t="full">Almost the whole stick</span></label>
-        <label><input type="radio" name="enc" value="hid"><span data-t="hid">Almost the whole stick, hidden vault</span></label>
-        <label><input type="checkbox" name="inst" value="1"><span data-t="inst">Add the VeraCrypt installer</span></label>
       </fieldset>
       <fieldset class="pick" id="models" hidden><legend data-t="lModels">AI models</legend>
         <label><input type="checkbox" name="model" value="Llama"><span>Llama</span></label>
